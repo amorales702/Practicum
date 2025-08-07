@@ -1,0 +1,1 @@
+{"classifier__class_weight": {"0": 1, "1": 0.8, "2": 4}, "classifier__max_depth": 30, "classifier__min_samples_leaf": 2, "classifier__min_samples_split": 10, "classifier__n_estimators": 300}

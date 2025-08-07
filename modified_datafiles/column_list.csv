@@ -1,0 +1,266 @@
+column_name,label,correct cat,var_type
+height,Child's Height (CM),Biological/Health,num
+fipsst,State FIPS Code,Remove,
+stratum,Sampling Stratum,Remove,
+hhid,Unique Household ID,Remove,
+formtype,Form Type,Remove,
+totkids_r,Number of Children in Household,Household/Living Situation,num
+tenure,The Conditions under Which Land or Buildings Are Held or Occupied,Household/Living Situation,cat
+hhlanguage,Primary Household Language,Household/Living Situation,cat
+sc_age_years,Age of Selected Child - In Years,Demographic,num
+sc_sex,Sex of Selected Child,Demographic,cat
+birth_mo,Birth Month,Remove,
+birth_yr,Birth Year,Remove,
+k4q30_r_1,Dental Provider Visit - Dentist,Remove,
+k4q30_r_2,Dental Provider Visit - Other,Remove,
+k4q30_r_3,Dental Provider Visit - No,Remove,
+dentalserv1,Dental Service - Check-up,Remove,
+dentalserv2,Dental Service - Cleaning,Remove,
+dentalserv3,Dental Service - Instructions on Toothbrushing,Remove,
+dentalserv4,Dental Service - X-Rays,Remove,
+dentalserv5,Dental Service - Fluoride Treatment,Remove,
+dentalserv6,Dental Service - Sealant,Remove,
+dentalserv7,Dental Service - Don't Know,Remove,
+k11q43r,How Many Times Moved to New Address,Household/Living Situation,num
+placeslived,Number of placed the child has lived,Household/Living Situation,num
+a1_age,Adult 1 - Age in Years,Remove,
+hhcount,Number of People Living at Address,Household/Living Situation,num
+famcount,Number of People That Are Family Members,Household/Living Situation,num
+breathing,Difficulty Breathing Past 12 Months,Biological/Health,cat
+swallowing,Difficulty Swallowing Past 12 Months,Biological/Health,cat
+stomach,Difficulty Stomach Past 12 Months,Biological/Health,cat
+physicalpain,Difficulty Physical Pain Past 12 Months,Biological/Health,cat
+toothaches,Difficulty Toothaches Past 12 Months,Biological/Health,cat
+gumbleed,Difficulty Bleeding Gums Past 12 Months,Biological/Health,cat
+cavities,Difficulty Cavities Past 12 Months,Biological/Health,cat
+memorycond,"Serious Difficulty Concentrating, Remembering, or Making Decisions",Behavioral,cat
+walkstairs,Serious Difficulty Walking or Climbing Stairs,Behavioral,cat
+dressing,Difficulty Dressing or Bathing,Behavioral,cat
+k2q43b,Deafness,Biological/Health,cat
+blindness,Blindness,Biological/Health,cat
+allergies,Allergies,Biological/Health,cat
+k2q40a,Asthma,Biological/Health,cat
+autoimmune,Autoimmune Disease,Biological/Health,cat
+k2q61a,Cerebral Palsy,Biological/Health,cat
+diabetes,Diabetes,Biological/Health,cat
+k2q42a,Epilepsy,Biological/Health,cat
+heart,Heart Condition,Biological/Health,cat
+headache,Headaches,Biological/Health,cat
+k2q38a,Tourette Syndrome,Biological/Health,cat
+k2q33a,Anxiety,Biological/Health,cat
+k2q32a,Depression,Biological/Health,cat
+downsyn,Down Syndrome,Biological/Health,cat
+blood,Blood Disorder,Biological/Health,cat
+cystfib,Cystic Fibrosis,Biological/Health,cat
+fasd,Fetal Alcohol Spectrum Disorder (FASD),Biological/Health,cat
+k2q34a,Behavior Problems,Biological/Health,cat
+k2q36a,Developmental Delay,Biological/Health,cat
+k2q60a,Intellectual Disability,Biological/Health,cat
+k2q37a,Speech Disorder,Biological/Health,cat
+k2q30a,Learning Disability,Biological/Health,cat
+k2q35a,Autism ASD,Biological/Health,cat
+k2q31a,ADD/ADHD,Remove,
+k2q31b,ADD/ADHD Currently,Remove,
+k2q31d,ADD/ADHD - Medication Currently,Biological/Health,cat
+addtreat,ADD/ADHD - Behavioral Treatment,Biological/Health,cat
+concussion,Concussion/Brain Injury,Biological/Health,cat
+k2q05,Born 3 or More Weeks Before Due Date,Biological/Health,cat
+s4q01,Doctor Visit,Remove,
+overweight,Doctor Identified as Overweight,Biological/Health,cat
+engage_fast,Eating Engagement - Fasting,Behavioral,cat
+engage_interest,Eating Engagement - No Interest,Behavioral,cat
+engage_picky,Eating Engagement - Picky,Behavioral,cat
+engage_binge,Eating Engagement - Binging,Behavioral,cat
+engage_purg,Eating Engagement - Purging,Behavioral,cat
+engage_pills,Eating Engagement - Pills,Behavioral,cat
+engage_exercise,Eating Engagement - Over-Exercise,Behavioral,cat
+engage_noeat,Eating Engagement - Not Eating,Behavioral,cat
+k4q01,Place Usually Goes Sick,Remove,
+usualgo,Place Usually Goes for Preventive Care,Remove,
+usualsick,Place Usually Goes for Sick Same As Preventive,Remove,
+visionscreenother,Vision Screening from Other Provider,Remove,
+eyedoctor,Visition Tested by Eye Doctor,Remove,
+k4q23,Emotions Concentration Behavior Medication,Biological/Health,cat
+k4q27,Needed Health Care Not Received,Biological/Health,cat
+hospitalstay,Admitted to Hospital,Remove,
+k6q15,Special Education Plan,Education,cat
+k4q36,Received Special Services,Remove,
+k5q10,Need a Referral,Remove,
+decisions_r,Health Care Decisions Needed,Remove,
+currcov,Health Insurance Coverage - Currently Covered (Use CURRINS),Remove,
+k12q03,Health Insurance - Current/Former Employer or Union,Remove,
+k12q04,Health Insurance - Insurance Company,Remove,
+k12q12,Health Insurance - Government Assistance Plan,Remove,
+tricare,Health Insurance - TRICARE,Remove,
+k11q03r,Health Insurance - Indian Health Service,Remove,
+hccovoth,Health Insurance - Other,Remove,
+stopwork,Past 12 Months - Stopped Working because of Health Status,Remove,
+cuthours,Past 12 Months -Cut Hours because of Health Conditions,Remove,
+avoidchg,Past 12 Months - Avoided Changing Jobs to Maintain Health Insurance,Remove,
+repeated,Child Repeated Any Grades,Education,cat
+k7q30,Sports Team or Sports Lessons - Past 12 Months,Behavioral,cat
+k7q31,Clubs or Organizations - Past 12 Months,Behavioral,cat
+k7q32,Organized Activities or Lessons - Past 12 Months,Behavioral,cat
+k7q37,Community Service or Volunteer Work - Past 12 Months,Behavioral,cat
+k7q38,Paid Work or Regular Job - Past 12 Months,Behavioral,cat
+bornusa,Born in the United States,Remove,
+k8q35,Someone to Turn To for Emotional Support,Biological/Health,cat
+k9q40,Anyone in Household Use Cigarettes,Household/Living Situation,cat
+vape,Vape/E-Cigarettes inside of Home,Household/Living Situation,cat
+k11q60,Cash Assistance from Government - Past 12 Months,Remove,
+k11q61,Food Stamps - Past 12 Months,Household/Living Situation,cat
+k11q62,Free or Reduced Cost Meals - Past 12 Months,Remove,
+ebtcards,School Meal Debit,Education,cat
+s9q34,WIC Benefits - Past 12 Months,Remove,
+ssi,Receive SSI,Remove,
+k10q11,Neighborhood - Sidewalks or Walking Paths,Household/Living Situation,cat
+k10q12,Neighborhood - Park or Playground,Household/Living Situation,cat
+k10q13,Neighborhood - Recreation Center,Household/Living Situation,cat
+k10q14,Neighborhood - Library or Bookmobile,Household/Living Situation,cat
+k10q20,Neighborhood - Litter or Garbage,Household/Living Situation,cat
+k10q22,Neighborhood - Poorly Kept or Rundown Housing,Household/Living Situation,cat
+k10q23,Neighborhood - Vandalism,Household/Living Situation,cat
+k9q96,Other Adult Child Can Rely On For Advice,Household/Living Situation,cat
+ace3,Child Experienced - Parent or Guardian Divorced,Household/Living Situation,cat
+ace4,Child Experienced - Parent or Guardian Died,Household/Living Situation,cat
+ace5,Child Experienced - Parent or Guardian Time in Jail,Household/Living Situation,cat
+ace6,"Child Experienced - Adults Slap, Hit, Kick, Punch Others",Household/Living Situation,cat
+ace7,Child Experienced - Victim of Violence,Household/Living Situation,cat
+ace8,Child Experienced - Lived with Mentally Ill,Household/Living Situation,cat
+ace9,Child Experienced - Lived with Person with Alcohol/Drug Problem,Household/Living Situation,cat
+ace10,Child Experienced - Treated Unfairly Because of Race,Household/Living Situation,cat
+ace11,Child Experienced - Treated Unfairly Because of Health Condition,Household/Living Situation,cat
+videophone,COVID - Virtual Health Care Visits,Remove,
+k2q31c,ADD/ADHD Severity Description,Y variable,
+bodyimage,Child's concern over body image,Behavioral,cat
+a1_sex,Adult 1 - Sex,Remove,
+a1_born,Adult 1 - Where Born,Remove,cat
+a1_employed_r,Adult 1 - Current Employment Status,Household/Living Situation,cat
+a1_grade,Adult 1 - Highest Completed Year of School,Demographic,cat
+a1_marital,Adult 1 - Marital Status,Household/Living Situation,cat
+a1_relation,Adult 1 - How Related to Child,Household/Living Situation,cat
+a2_relation,Adult 2 - How Related to Child,Household/Living Situation,cat
+a1_active,Adult 1 - Active Duty,Household/Living Situation,cat
+a1_physhealth,Adult 1 - Physical Health,Remove,
+a1_menthealth,Adult 1 - Mental or Emotional Health,Remove,
+k2q01,General Health,Biological/Health,cat
+k2q01_d,Teeth Description,Remove,
+k5q40,How Often - Spend Enough Time,Remove,
+k5q41,How Often - Listen Carefully,Remove,
+k5q42,How Often - Show Sensitivity,Remove,
+k5q43,How Often - Provide Specific Information,Remove,
+k5q44,How Often - Feel Like a Partner,Remove,
+k3q20,Health Insurance - Benefits Cover Services,Remove,
+k3q22,Health Insurance - Allow to See Provider,Remove,
+k6q71_r,Show Interest and Curiosity,Behavioral,cat
+k7q84_r,Works to Finish Tasks Started,Behavioral,cat
+k7q85_r,Stays Calm and In Control When Challenged,Behavioral,cat
+k7q82_r,Cares About Doing Well in School,Education,cat
+k7q83_r,Does All Required Homework,Education,cat
+k7q70_r,Argues Too Much,Behavioral,cat
+bullied_r,"Bullied, Picked On, or Excluded by Others",Household/Living Situation,cat
+bully,"Bullies Others, Picks on Them, or Excludes Them",Behavioral,cat
+talkabout,Facing Problems - How Often Talk Together,Remove,
+wktosolve,Facing Problems - How Often Work Together,Remove,
+strengths,Facing Problems - How Often Draw on Strengths,Remove,
+hopeful,Facing Problems - How Often Stay Hopeful,Remove,
+k10q30,People In Neighborhood Help Each Other Out,Household/Living Situation,cat
+k10q31,Watch Out for Other's Children,Behavioral,cat
+k10q40_r,Child is Safe In Neighborhood,Household/Living Situation,cat
+goforhelp,Know Where to Go For Help,Household/Living Situation,cat
+k10q41_r,Child Is Safe at School,Education,cat
+k8q31,How Often Have You Felt - Child Hard to Care For,Behavioral,cat
+k8q32,How Often Have You Felt - Child Really Bothers You,Behavioral,cat
+k8q34,How Often Have You Felt - Angry with Child,Behavioral,cat
+howmuch,How Much Medical Health Care - Past 12 Months,Biological/Health,cat
+athomehc,Hours Spent Providing Home Health Care,Remove,
+arrangehc,Hours Spent Arranging Health Medical Care,Remove,
+k7q02r_r,Days Child Missed School - Illness or Injury,Education,cat
+k7q04r_r,Times School Contacted Household About Problems,Household/Living Situation,cat
+physactiv,"Exercise, Play Sport, or Physical Activity for 60 Minutes",Behavioral,cat
+hoursleep,Past Week - How Many Hours of Sleep Average,Behavioral,cat
+screentime,"How Much Time Spent with TV, Cellphone, Computer",Behavioral,cat
+k8q11,How Many Days - Family Eat Meal Together,Household/Living Situation,cat
+foodsit,Food Situation In Household - Past 12 Months,Household/Living Situation,cat
+evalfasd,Evaluation for a Fetal Alcohol Spectrum Disorder Recommended,Remove,
+recevalfasd,Received an Evaluation for FASD,Remove,
+missmortgage,Not Able to Pay Mortgage or Rent,Household/Living Situation,cat
+everhomeless,Homeless or Lived in Shelter,Household/Living Situation,cat
+hcability,Health Affected Ability - How Often,Remove,
+k4q20r,Preventive Visit - How Many Times,Remove,
+docroom,Preventive Visit - How Long with Doctor,Remove,
+wgtconc,Concerned About Weight,Remove,
+gowhensick,Place Usually Goes Sick - Where,Remove,
+dentistvisit,Preventive Dental Visit - How Many Visits,Remove,
+k4q22_r,Mental Health Professional Treatment,Biological/Health,cat
+k4q24_r,Specialist Visit,Remove,
+c4q04,Frustrated In Efforts to Get Service,Remove,
+hospitaler,Hospital Emergency Room Visits,Biological/Health,cat
+k4q04_r,Personal Doctor or Nurse - One or More,Remove,
+k5q20_r,Arrange Or Coordinate Care Among Doctors,Remove,
+k5q31_r,"Provider Communication with School, Child Care, Special Education Program",Remove,
+k8q21,Share Ideas or Talk About Things That Matter,Remove,
+k8q30,How Well Handling Demands of Raising Children,Remove,
+k7q33,How Often Attend Events or Activities,Behavioral,cat
+bedtime,How Often - Go to Bed at Same Time,Behavioral,cat
+k3q04_r,Health Insurance Coverage - Past 12 Months (Use INSGAP),Remove,
+ace1,Hard to Cover Basics Like Food or Housing,Household/Living Situation,cat
+makefriend,Difficulty Making or Keeping Friends,Behavioral,cat
+grades,Grades Received in School,Education,cat
+homeevic,Worried about Being Evicted,Remove,
+year,Survey Year,Remove,
+metro_yn,Metropolitan Statistical Area Status,Household/Living Situation,cat
+mpc_yn,Metropolitan Principal City Status,Household/Living Situation,cat
+totage_0_5,Count of Children Ages 0 to 5 in Household,Remove,
+totage_6_11,Count of Children Ages 6 to 11 in Household,Remove,
+totage_12_17,Count of Children Ages 12 to 17 in Household,Remove,
+totcshcn,Count of Children with Special Health Care Needs in Household,Household/Living Situation,num
+totnonshcn,Count of Children without Special Health Care Needs in Household,Household/Living Situation,num
+sc_cshcn,Special Health Care Needs Status of Selected Child,Remove,
+sc_race_r,"Race of Selected Child, Detailed",Demographic,cat
+sc_hispanic_r,"Hispanic Origin of Selected Child, Recode",Remove,
+sc_english,SC  Speaks English,Remove,
+sc_k2q10,SC Needs or Uses Medication Currently,Remove,
+sc_k2q13,SC Needs or Uses More Medical Care than Others,Remove,
+sc_k2q16,SC Limited Ability,Remove,
+sc_k2q19,SC Special Therapy,Remove,
+sc_k2q22,SC Needs Treatment for Emotion Develop Behave,Behavioral,cat
+sc_age_lt4,Age of Selected Child - Less than 4 Months,Demographic,cat
+sc_age_lt6,Age of Selected Child - Less than 6 Months,Demographic,cat
+sc_age_lt9,Age of Selected Child - Less than 9 Months,Demographic,cat
+sc_age_lt10,Age of Selected Child - Less than 10 Months,Demographic,cat
+agepos4,Birth Order of Selected Children in Household,Remove,
+tenure_if,Imputation Flag for TENURE,Remove,
+totmale,Count of Male Children in Household,Remove,
+totfemale,Count of Female Children in Household,Remove,
+sc_race_r_if,Imputation Flag for SC_RACE_R,Remove,
+sc_racer,"Race of Selected Child, Recode",Remove,
+sc_hispanic_r_if,Imputation Flag for SC_HISPANIC_R,Remove,
+sc_sex_if,Imputation Flag for SC_SEX,Remove,
+birthwt_oz_s,"Standardized Birth Weight, Ounces",Biological/Health,cat
+house_gen,Parental Nativity,Remove,
+family_r,Family Structure,Household/Living Situation,cat
+currins,Health Insurance Coverage - Currently Covered,Remove,
+insgap,Health Insurance Coverage - Past 12 Months,Remove,
+instype,Insurance Type (Revised),Remove,
+birthwt_vl,Birth Weight is Very Low (<1500g),Remove,
+birthwt_l,Birth Weight is Low (<2500g),Remove,
+birthwt,Birth Weight Status,Remove,
+fpl_if,Imputation Flag for FPL,Remove,
+a1_grade_if,Imputation Flag for A1_GRADE,Remove,
+birth_yr_f,BIRTH_YR Data Quality Flag,Remove,
+sc_asian,Asian Alone or in Combination with Other Race,Demographic,cat
+sc_aian,American Indian or Alaska Native Alone or in Combination with Other Race,Demographic,cat
+sc_nhpi,Native Hawaiian or Other Pacific Islanders Alone or in Combination with Other Race,Demographic,cat
+weight,Child's Weight (KG),Biological/Health,num
+bmiclass,"Body Mass Index, Percentile",Biological/Health,num
+hhcount_if,Imputation Flag for HHCOUNT,Remove,
+higrade,Highest Level of Education among Reported Adults,Remove,
+higrade_tvis,"Highest Level of Education among Reported Adults, Detail",Remove,
+fpl_i1,"Family Poverty Ratio, First Implicate",Household/Living Situation,num
+fpl_i2,"Family Poverty Ratio, Second Implicate",Household/Living Situation,num
+fpl_i3,"Family Poverty Ratio, Third Implicate",Household/Living Situation,num
+fpl_i4,"Family Poverty Ratio, Fourth Implicate",Household/Living Situation,num
+fpl_i5,"Family Poverty Ratio, Fifth Implicate",Household/Living Situation,num
+fpl_i6,"Family Poverty Ratio, Sixth Implicate",Household/Living Situation,num
+fwc,Selected Child Weight,Remove,

@@ -1,0 +1,41 @@
+Feature,Label
+K2q31d,ADD/ADHD - Medication Currently
+K2q30c,Learning Disability Severity
+Memorycond_2,Memorycond (No)
+Weight,Weight
+Hcextent,Health Affected Ability - Extent
+K7q70_r,Argues Too Much
+Fwc,Weight
+A1_age,Adult 1 Age
+Birthwt_oz_s,Birth Weight 
+K8q31,Child Hard to Care For
+K2q33c,Anxiety Severity
+K7q85_r,Stays Calm When Challenged
+Addtreat,Behavioral Treatment
+Hcability,Health Affected Ability - Freq
+K8q32,Child Really Bothers You
+K7q84_r,Works to Finish Tasks Started
+Year,Survey Year
+K2q34b,Behavior Problems Currently
+A1_menthealth,A1_menthealth
+Fpl_i5,"Family Poverty Ratio, Fifth Implicate"
+Fpl_i1,"Family Poverty Ratio, First Implicate"
+Fpl_i2,"Family Poverty Ratio, Second Implicate"
+Height,Height
+Fpl_i3,"Family Poverty Ratio, Third Implicate"
+Fpl_i4,"Family Poverty Ratio, Fourth Implicate"
+Fpl_i6,"Family Poverty Ratio, Sixth Implicate"
+A2_age,Adult 2 Age
+Sc_age_years,Age In Years
+Sesplanyr,Special Education Plan - Age in Years
+K4q37,Received Special Services - Age in Years
+K2q35a_1_years,Autism ASD - First Told Age in Years
+Spcservmo,Received Special Services - Age in Months
+Liveusa_yr,How Long Living in the United States - Years
+Breastfedend_mo_s,Stopped Breastfeeding - Months
+Frstformula_mo_s,First Fed Formula - Months
+K6q13b,Questionnaire Covers Interaction Concerns
+_sc_k2q14_nan,Medical Care Used or Needed (Null)
+_sc_k2q14_1.0,Medical Care Used or Needed (Yes)
+_k2q34c_2.0,Behavior Problems Severity (Moderate)
+_k2q34c_3.0,Behavior Problems Severity (Severe)
